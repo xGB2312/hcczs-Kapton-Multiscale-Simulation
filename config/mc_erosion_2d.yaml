@@ -1,0 +1,22 @@
+case_id: mc_2d_case
+case_name: kapton_ao_2d
+random_seed: 42
+grid_width: 140
+grid_height: 80
+num_steps: 60
+ao_events_per_step: 45
+p_erosion: 0.42
+p_undercut: 0.18
+edge_factor: 0.35
+erosion_increment: 1.0
+pinhole_enabled: true
+pinhole_count: 3
+pinhole_radius: 3
+pinhole_positions:
+  - [30, 3]
+  - [70, 3]
+  - [110, 3]
+cell_size_x: 0.5
+cell_size_z: 0.5
+save_interval: 15
+output_dir: outputs

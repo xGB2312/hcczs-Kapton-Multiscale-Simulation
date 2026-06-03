@@ -1,0 +1,36 @@
+random_seed: 42
+output_dir: outputs
+
+lambda_values: [0, 4, 7]
+lambda_values_full: [0, 4, 5, 6, 7]
+
+defect_types:
+  - circular_pit
+  - edge_notch
+  - random_multi_pit
+
+representative_defect_type: edge_notch
+
+impact_positions:
+  - center
+  - offset
+
+mc_to_lsdyna_mapping:
+  length_scale:
+    value: 1.0
+    unit: micrometer
+    note: "One MC grid cell is treated as one equivalent micrometer-scale defect unit for relative comparison, not absolute orbital erosion prediction."
+
+defect_metrics_csv: outputs/data/lsdyna_equivalent_defect_params.csv
+md_parameters_csv: outputs/tables/md_extracted_parameters.csv
+md_degradation_csv: outputs/tables/md_degradation_factors.csv
+representative_case_id: mc_3d_case
+
+plate:
+  length_mm: 20.0
+  width_mm: 20.0
+  thickness_mm: 0.05
+
+material_defaults:
+  density: 1.42e-9
+  poisson: 0.34

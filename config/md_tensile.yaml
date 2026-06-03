@@ -1,0 +1,43 @@
+samples:
+  pristine:
+    path: data/md_tensile/pristine/stress_strain.txt
+    label: "Pristine Kapton"
+
+  ao_damaged:
+    path: data/md_tensile/ao_damaged/stress_strain.txt
+    label: "AO-damaged Kapton"
+
+  ao_uv_damaged:
+    path: data/md_tensile/ao_uv_damaged/stress_strain.txt
+    label: "AO/UV-equivalent damaged Kapton"
+
+columns:
+  step: step
+  strain: strain
+  stress: stress_xx
+  temperature: temperature
+  potential_energy: potential_energy
+
+units:
+  stress: GPa
+  strain: dimensionless
+
+elastic_fit_range:
+  min: 0.0
+  max: 0.03
+
+yield_offset:
+  enabled: true
+  offset_strain: 0.002
+
+smoothing:
+  enabled: true
+  window: 21
+  polyorder: 3
+
+failure_drop_fraction: 0.80
+
+output:
+  figures_dir: outputs/figures
+  tables_dir: outputs/tables
+  data_dir: outputs/data

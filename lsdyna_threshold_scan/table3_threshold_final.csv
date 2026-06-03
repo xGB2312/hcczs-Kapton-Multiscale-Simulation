@@ -1,0 +1,6 @@
+﻿lambda,replicate_count,failed_replicates,failed_replicate_fraction,failed_solids_mean,failed_solids_sd,deleted_nodes_mean,first_failure_time_min_ms,first_failure_time_max_ms,interpretation
+0.0,3,0,0.0,0,0.0,0,,,No failure observed; stable baseline.
+4.0,3,2,0.6666666666666666,1.3333333333333333,1.1547005383792515,0,7.9927e-05,7.993e-05,First onset of offset-impact failure; threshold begins to appear.
+5.0,3,2,0.6666666666666666,1.3333333333333333,1.1547005383792515,0,7.4461e-05,7.4464e-05,Threshold region remains active; localized failure persists.
+6.0,3,2,0.6666666666666666,1.3333333333333333,1.1547005383792515,0,7.2731e-05,7.2733e-05,Coupling-driven failure is sustained and appears earlier.
+7.0,3,3,1.0,2.6666666666666665,1.1547005383792515,0.3333333333333333,7.0889e-05,8.1939e-05,Strong coupling regime; all replicates fail and topological damage intensifies.

@@ -1,0 +1,16 @@
+﻿case,lambda,replicate,status,warnings,failed_solid_elements,deleted_nodes,first_failure_time_ms
+lambda_0p0_rep1,0.0,1,normal,0,0,0,
+lambda_0p0_rep2,0.0,2,normal,0,0,0,
+lambda_0p0_rep3,0.0,3,normal,0,0,0,
+lambda_4p0_rep1,4.0,1,normal,0,0,0,
+lambda_4p0_rep2,4.0,2,normal,2,2,0,7.9927e-05
+lambda_4p0_rep3,4.0,3,normal,2,2,0,7.993e-05
+lambda_5p0_rep1,5.0,1,normal,0,0,0,
+lambda_5p0_rep2,5.0,2,normal,2,2,0,7.4461e-05
+lambda_5p0_rep3,5.0,3,normal,2,2,0,7.4464e-05
+lambda_6p0_rep1,6.0,1,normal,0,0,0,
+lambda_6p0_rep2,6.0,2,normal,2,2,0,7.2731e-05
+lambda_6p0_rep3,6.0,3,normal,2,2,0,7.2733e-05
+lambda_7p0_rep1,7.0,1,normal,4,4,1,8.1939e-05
+lambda_7p0_rep2,7.0,2,normal,2,2,0,7.0889e-05
+lambda_7p0_rep3,7.0,3,normal,2,2,0,7.0891e-05
